@@ -1,8 +1,0 @@
-{
-  "name": "xinghanshunwei-site",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "test": "node --test functions/api/*.test.mjs"
-  }
-}
